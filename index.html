@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>미니 게임 모음</title>
+<style>
+  body {
+    margin: 0; min-height: 100vh; background: #14161f; color: #eef0f6;
+    font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px;
+  }
+  h1 { margin: 0; font-size: 32px; }
+  .cards { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
+  a.card {
+    width: 220px; padding: 28px 20px; border-radius: 16px; background: #1f2333;
+    color: inherit; text-decoration: none; text-align: center;
+    transition: transform .15s, box-shadow .15s;
+  }
+  a.card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+  .icon { font-size: 56px; }
+  .name { font-size: 20px; font-weight: bold; margin: 10px 0 6px; }
+  .desc { font-size: 13px; color: #9aa3c7; line-height: 1.5; }
+</style>
+</head>
+<body>
+  <h1>🎮 미니 게임 모음</h1>
+  <div class="cards">
+    <a class="card" href="minesweeper.html">
+      <div class="icon">💣</div>
+      <div class="name">지뢰찾기</div>
+      <div class="desc">숫자 단서로 지뢰를 피해<br>모든 칸을 열어 보세요</div>
+    </a>
+    <a class="card" href="tetris.html">
+      <div class="icon">🧱</div>
+      <div class="name">블록 쌓기 퍼즐</div>
+      <div class="desc">떨어지는 블록을 맞춰<br>줄을 채워 없애세요</div>
+    </a>
+  </div>
+</body>
+</html>
